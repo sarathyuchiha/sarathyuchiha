@@ -1,11 +1,24 @@
-Hi, I'm Krishnasarathy 👋
+# Hi, I'm Krishnasarathy 👋
 
-Embedded Firmware Engineer (in training) | STM32 · C/C++ · FreeRTOS
+### Embedded Firmware Engineer (in training) | STM32 · C/C++ · FreeRTOS
 
 I'm a final-year Electronics & Communication Engineering student building microcontroller firmware and custom hardware—from bare-metal peripheral drivers to real-time systems.
 
+---
 
-Featured Projects
+### Tech Stack & Tools
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge)
+![STMicroelectronics](https://img.shields.io/badge/STMicroelectronics-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Espressif](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2D3748?style=for-the-badge)
+![Arduino Nano](https://img.shields.io/badge/Arduino_Nano-00878F?style=for-the-badge)
+![Protocols](https://img.shields.io/badge/UART_|_I2C_|_SPI_|_RS--485-4A5568?style=for-the-badge)
+
+---
+
+### Featured Projects
 
 - **DRBES (Distributed Residential Backup Energy Scheduler)** — STM32F103C8T6 master controller running FreeRTOS paired with ESP32 room nodes over RS-485/RJ45, hybrid mmWave/PIR occupancy sensing, and a standalone hardware battery simulator. *(Final-year IEEE project)*
 - **HaptiSafe** — 1st Prize winner, Department Mini Project Expo 2026.
@@ -23,5 +36,5 @@ Featured Projects
 
 ### Connect
 
-- **LinkedIn:** [Add your profile](YOUR_LINKEDIN_URL)
-- **Email:** YOUR_EMAIL
+- **LinkedIn:** [Add your profile](www.linkedin.com/in/krishna-sarathy-99ba37357)
+- **Email:** ksrinivasan188@gmail.com

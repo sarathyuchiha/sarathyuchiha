@@ -36,5 +36,5 @@ I'm a final-year Electronics & Communication Engineering student building microc
 
 ### Connect
 
-- **LinkedIn:** [Add your profile](www.linkedin.com/in/krishna-sarathy-99ba37357)
+- **LinkedIn:** [KRISHNASARATHY](www.linkedin.com/in/krishna-sarathy-99ba37357)
 - **Email:** ksrinivasan188@gmail.com

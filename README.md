@@ -20,7 +20,7 @@ I'm a final-year Electronics & Communication Engineering student building microc
 
 ### Featured Projects
 
-- **DRBES (Distributed Residential Backup Energy Scheduler)** — STM32F103C8T6 master controller running FreeRTOS paired with ESP32 room nodes over RS-485/RJ45, hybrid mmWave/PIR occupancy sensing, and a standalone hardware battery simulator. *(Final-year IEEE project)*
+- **DRBES (Distributed Residential Backup Energy Scheduler)** — STM32F103C8T6 master controller running FreeRTOS paired with ESP32 room nodes over RS-485/RJ45, hybrid mmWave/PIR occupancy sensing, and a standalone hardware battery simulator. 
 - **HaptiSafe** — 1st Prize winner, Department Mini Project Expo 2026.
 - **4-Channel Desk RGB & Lamp Controller** — Arduino Nano driver with discrete MOSFET/transistor stages, dual DC-DC buck converters, EEPROM persistence, and rotary-encoder mode controls.
 
@@ -36,5 +36,5 @@ I'm a final-year Electronics & Communication Engineering student building microc
 
 ### Connect
 
-- **LinkedIn:** [KRISHNASARATHY](www.linkedin.com/in/krishna-sarathy-99ba37357)
+- **LinkedIn:** [KRISHNASARATHY](https://www.linkedin.com/in/krishna-sarathy-99ba37357)
 - **Email:** ksrinivasan188@gmail.com

@@ -2,7 +2,7 @@
 
 ### Embedded Firmware Engineer (in training) | STM32 · C/C++ · FreeRTOS
 
-I'm a final-year Electronics & Communication Engineering student building microcontroller firmware and custom hardware—from bare-metal peripheral drivers to real-time systems.
+I'm a final-year Electronics & Communication Engineering student building microcontroller firmware and custom hardware—from bare-metal to real-time systems.
 
 ---
 
